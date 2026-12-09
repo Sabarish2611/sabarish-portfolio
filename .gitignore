@@ -45,3 +45,6 @@ next-env.d.ts
 
 # original personal photos (only optimized versions are committed)
 /photos-raw
+
+# local codebase notes (not committed)
+/docs/
